@@ -10,4 +10,3 @@ requests
 pandas
 reportlab
 plotly
-MySQLdb
